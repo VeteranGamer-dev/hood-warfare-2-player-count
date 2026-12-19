@@ -7,11 +7,11 @@ How many people are playing [Hood Warfare 2](https://store.steampowered.com/app/
 <!-- stats:start -->
 | | Players | When (US Eastern) |
 |---|---:|---|
-| Latest reading | **122** | Dec 18, 2026, 5:05 PM EST |
+| Latest reading | **155** | Dec 18, 2026, 9:05 PM EST |
 | Peak in the last 24 hours | 191 | Dec 17, 2026, 10:05 PM EST |
 | Highest reading recorded | 15,058 | Oct 13, 2026, 10:05 PM EDT |
 
-1,605 readings since Oct 12, 2026, 9:04 AM EDT.
+1,609 readings since Oct 12, 2026, 9:04 AM EDT.
 <!-- stats:end -->
 
 ## Before this tracker started
