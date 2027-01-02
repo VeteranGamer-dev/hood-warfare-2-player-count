@@ -1940,3 +1940,8 @@ timestamp_utc,players,source
 2027-01-01T20:05:06Z,125,steam_api
 2027-01-01T21:05:06Z,134,steam_api
 2027-01-01T22:05:06Z,140,steam_api
+2027-01-01T23:05:06Z,157,steam_api
+2027-01-02T00:05:06Z,170,steam_api
+2027-01-02T01:05:06Z,180,steam_api
+2027-01-02T02:05:06Z,218,steam_api
+2027-01-02T03:05:06Z,208,steam_api
